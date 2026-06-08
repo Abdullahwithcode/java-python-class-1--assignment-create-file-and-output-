@@ -1,0 +1,5 @@
+print("Hello, World!")
+print("Name: Abdullah Malik!")
+print("Age: 18!")
+print("I am a student of Computer Science at the SMIT!")
+print("I am passionate about programming and technology.")
